@@ -1,0 +1,550 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "teguh",
+      "password": "password123",
+      "name": "Teguh Aprianto",
+      "role": "owner",
+      "email": "teguh.aprianto@umkmsmart.com"
+    },
+    {
+      "id": "u2",
+      "username": "admin",
+      "password": "adminpassword",
+      "name": "Siti Rahma",
+      "role": "admin",
+      "email": "siti.rahma@umkmsmart.com"
+    },
+    {
+      "id": "u3",
+      "username": "kasir",
+      "password": "kasirpassword",
+      "name": "Rian Hidayat",
+      "role": "kasir",
+      "email": "rian.hidayat@umkmsmart.com"
+    }
+  ],
+  "roles": [
+    {
+      "id": "r1",
+      "name": "admin",
+      "description": "Akses penuh sistem manajemen UMKM"
+    },
+    {
+      "id": "r2",
+      "name": "kasir",
+      "description": "Akses untuk POS Kasir, penjualan, dan mengelola pelanggan"
+    },
+    {
+      "id": "r3",
+      "name": "owner",
+      "description": "Akses dashboard utama dan semua laporan statistik keuangan"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat1",
+      "name": "Makanan",
+      "description": "Aneka olahan makanan siap saji dan kue kering"
+    },
+    {
+      "id": "cat2",
+      "name": "Minuman",
+      "description": "Minuman hangat, dingin, kopi, dan jus"
+    },
+    {
+      "id": "cat3",
+      "name": "Fashion",
+      "description": "Pakaian, hijab, jaket, dan aksesoris fashion"
+    },
+    {
+      "id": "cat4",
+      "name": "Elektronik",
+      "description": "Gawai, alat charger, kabel data, headset"
+    },
+    {
+      "id": "cat5",
+      "name": "Jasa",
+      "description": "Layanan potong rambut, laundry kiloan, reparasi, dll"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Kopi Susu Aren Gula Semut",
+      "description": "Kopi robusta dengan pemanis gula aren alami beraroma wangi.",
+      "buyPrice": 7000,
+      "sellPrice": 15000,
+      "stock": 45,
+      "category_id": "cat2",
+      "photoUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456001",
+      "sku": "PROD-KOPI-AREN"
+    },
+    {
+      "id": "p2",
+      "name": "Bakso Sapi Kuah Sempurna",
+      "description": "Bakso urat sapi asli dengan kuah kaldu sapi hangat nan lezat.",
+      "buyPrice": 12000,
+      "sellPrice": 22000,
+      "stock": 3,
+      "category_id": "cat1",
+      "photoUrl": "https://images.unsplash.com/photo-1583085002166-7080b43cedfa?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456002",
+      "sku": "PROD-BAKSO-SAPI"
+    },
+    {
+      "id": "p3",
+      "name": "Nasi Goreng Kampung Spesial",
+      "description": "Nasi goreng tradisional dengan lauk ayam suwir, telur mata sapi, dan acar.",
+      "buyPrice": 10000,
+      "sellPrice": 18000,
+      "stock": 30,
+      "category_id": "cat1",
+      "photoUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456003",
+      "sku": "PROD-NASGUR"
+    },
+    {
+      "id": "p4",
+      "name": "Keripik Singkong Renyah Pedas",
+      "description": "Keripik singkong kering bumbu balado pedas manis buatan UMKM lokal.",
+      "buyPrice": 4000,
+      "sellPrice": 8000,
+      "stock": 12,
+      "category_id": "cat1",
+      "photoUrl": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456004",
+      "sku": "PROD-SING-PEDAS"
+    },
+    {
+      "id": "p5",
+      "name": "Jus Alpukat Mentega Segar",
+      "description": "Alpukat mentega murni diblender dengan kuah susu kental manis cokelat mewah.",
+      "buyPrice": 6000,
+      "sellPrice": 13000,
+      "stock": 0,
+      "category_id": "cat2",
+      "photoUrl": "https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456005",
+      "sku": "PROD-JUS-ALPU"
+    },
+    {
+      "id": "p6",
+      "name": "Kaos Polos Premium Combed 30s",
+      "description": "Bahan 100% cotton combed sangat sejuk dan nyaman dipakai harian.",
+      "buyPrice": 35000,
+      "sellPrice": 65000,
+      "stock": 25,
+      "category_id": "cat3",
+      "photoUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456006",
+      "sku": "PROD-KAOS-COMBED"
+    },
+    {
+      "id": "p7",
+      "name": "Hijab Pashmina Voal Premium",
+      "description": "Bahan voal premium berkualitas lembut, mudah dibentuk, nyaman sepanjang hari.",
+      "buyPrice": 18000,
+      "sellPrice": 35000,
+      "stock": 50,
+      "category_id": "cat3",
+      "photoUrl": "https://images.unsplash.com/photo-1609172765447-fd962df8d49a?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456007",
+      "sku": "PROD-HIJAB-VOAL"
+    },
+    {
+      "id": "p8",
+      "name": "Fast Charger USB Type-C 20W",
+      "description": "Kepala charger fast charging untuk gadget modern dengan kestabilan suhu.",
+      "buyPrice": 30000,
+      "sellPrice": 75000,
+      "stock": 8,
+      "category_id": "cat4",
+      "photoUrl": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456008",
+      "sku": "PROD-CHARGER-20W"
+    },
+    {
+      "id": "p9",
+      "name": "Jasa Laundry Kiloan Ekstra Wangi",
+      "description": "Layanan pencucian pakaian standard basah-kering-setrika parfum premium.",
+      "buyPrice": 0,
+      "sellPrice": 7000,
+      "stock": 999,
+      "category_id": "cat5",
+      "photoUrl": "https://images.unsplash.com/photo-1545173168-9f1947eebd01?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456009",
+      "sku": "PROD-LAUNDRY"
+    },
+    {
+      "id": "p10",
+      "name": "Earphone Bluetooth Stereo Bass",
+      "description": "Earphone bluetooth nirkabel dengan ketahanan baterai tinggi dan dynamic bass.",
+      "buyPrice": 45000,
+      "sellPrice": 110000,
+      "stock": 15,
+      "category_id": "cat4",
+      "photoUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=200",
+      "barcode": "899123456010",
+      "sku": "PROD-TWS-BASS"
+    }
+  ],
+  "customers": [
+    {
+      "id": "c1",
+      "name": "Budi Santoso",
+      "phone": "08123456789",
+      "email": "budi.santoso@gmail.com",
+      "address": "Jl. Mangga Dua No. 15, Jakarta Pusat"
+    },
+    {
+      "id": "c2",
+      "name": "Anita Wijaya",
+      "phone": "08234567890",
+      "email": "anita.wijaya@ymail.com",
+      "address": "Jl. Pahlawan No. 43, Semarang Timur"
+    },
+    {
+      "id": "c3",
+      "name": "Rizky Pratama",
+      "phone": "08567890123",
+      "email": "rizky.pratama@outlook.com",
+      "address": "Apartemen Kelapa Gading Tower B, Jakarta Utara"
+    },
+    {
+      "id": "c_default",
+      "name": "Pelanggan Umum (Walk-in)",
+      "phone": "-",
+      "email": "-",
+      "address": "-"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "s1",
+      "name": "PT Sumber Pangan Jaya",
+      "contact": "021-555678 (Bpk. Joko)",
+      "address": "Kawasan Industri Candi Blok C3 No.10, Semarang",
+      "suppliedProducts": "Bahan tepung, daging bakso, singkong mentah, bumbu racik"
+    },
+    {
+      "id": "s2",
+      "name": "CV Busana Hijrah Abadi",
+      "contact": "0812-4433-2211 (Ibu Aminah)",
+      "address": "Sentra Bordir Soreang No. 74, Soreang, Bandung",
+      "suppliedProducts": "Fashion, Kain Combed, Pashmina Voal"
+    },
+    {
+      "id": "s3",
+      "name": "Toko Kopi Rempah Nusantara",
+      "contact": "0813-8877-6655 (Bpk. Salim)",
+      "address": "Jl. Temanggung KM 3, Temanggung, Jawa Tengah",
+      "suppliedProducts": "Biji kopi robusta, gula semut aren"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "purch_1",
+      "date": "2026-05-15T09:30:00Z",
+      "supplier_id": "s3",
+      "supplier_name": "Toko Kopi Rempah Nusantara",
+      "total": 350000,
+      "items": [
+        {
+          "id": "pd1",
+          "purchase_id": "purch_1",
+          "product_id": "p1",
+          "product_name": "Kopi Susu Aren Gula Semut",
+          "quantity": 50,
+          "buyPrice": 7000
+        }
+      ]
+    },
+    {
+      "id": "purch_2",
+      "date": "2026-05-20T14:15:00Z",
+      "supplier_id": "s2",
+      "supplier_name": "CV Busana Hijrah Abadi",
+      "total": 1050000,
+      "items": [
+        {
+          "id": "pd2",
+          "purchase_id": "purch_2",
+          "product_id": "p6",
+          "product_name": "Kaos Polos Premium Combed 30s",
+          "quantity": 20,
+          "buyPrice": 35000
+        },
+        {
+          "id": "pd3",
+          "purchase_id": "purch_2",
+          "product_id": "p7",
+          "product_name": "Hijab Pashmina Voal Premium",
+          "quantity": 15,
+          "buyPrice": 18000
+        }
+      ]
+    }
+  ],
+  "sales": [
+    {
+      "id": "sale_1",
+      "date": "2026-05-28T11:20:00Z",
+      "customer_id": "c1",
+      "customer_name": "Budi Santoso",
+      "total": 82000,
+      "discount": 2000,
+      "tax": 8000,
+      "grandTotal": 88000,
+      "paymentMethod": "Tunai",
+      "paymentStatus": "Lunas",
+      "cashAmount": 100000,
+      "changeAmount": 12000,
+      "items": [
+        {
+          "id": "sd1",
+          "sale_id": "sale_1",
+          "product_id": "p1",
+          "product_name": "Kopi Susu Aren Gula Semut",
+          "quantity": 2,
+          "sellPrice": 15000
+        },
+        {
+          "id": "sd2",
+          "sale_id": "sale_1",
+          "product_id": "p2",
+          "product_name": "Bakso Sapi Kuah Sempurna",
+          "quantity": 2,
+          "sellPrice": 22000
+        },
+        {
+          "id": "sd3",
+          "sale_id": "sale_1",
+          "product_id": "p4",
+          "product_name": "Keripik Singkong Renyah Pedas",
+          "quantity": 1,
+          "sellPrice": 8000
+        }
+      ]
+    },
+    {
+      "id": "sale_2",
+      "date": "2026-05-30T15:40:00Z",
+      "customer_id": "c2",
+      "customer_name": "Anita Wijaya",
+      "total": 145000,
+      "discount": 5000,
+      "tax": 14000,
+      "grandTotal": 154000,
+      "paymentMethod": "QRIS",
+      "paymentStatus": "Lunas",
+      "cashAmount": 154000,
+      "changeAmount": 0,
+      "items": [
+        {
+          "id": "sd4",
+          "sale_id": "sale_2",
+          "product_id": "p6",
+          "product_name": "Kaos Polos Premium Combed 30s",
+          "quantity": 1,
+          "sellPrice": 65000
+        },
+        {
+          "id": "sd5",
+          "sale_id": "sale_2",
+          "product_id": "p7",
+          "product_name": "Hijab Pashmina Voal Premium",
+          "quantity": 2,
+          "sellPrice": 35000
+        },
+        {
+          "id": "sd6",
+          "sale_id": "sale_2",
+          "product_id": "p1",
+          "product_name": "Kopi Susu Aren Gula Semut",
+          "quantity": 1,
+          "sellPrice": 15000
+        }
+      ]
+    },
+    {
+      "id": "sale_3",
+      "date": "2026-06-01T08:10:00Z",
+      "customer_id": "c_default",
+      "customer_name": "Pelanggan Umum (Walk-in)",
+      "total": 30000,
+      "discount": 0,
+      "tax": 3000,
+      "grandTotal": 33000,
+      "paymentMethod": "E-Wallet",
+      "paymentStatus": "Lunas",
+      "cashAmount": 33000,
+      "changeAmount": 0,
+      "items": [
+        {
+          "id": "sd7",
+          "sale_id": "sale_3",
+          "product_id": "p1",
+          "product_name": "Kopi Susu Aren Gula Semut",
+          "quantity": 2,
+          "sellPrice": 15000
+        }
+      ]
+    },
+    {
+      "id": "sale_4",
+      "date": "2026-06-01T10:30:00Z",
+      "customer_id": "c3",
+      "customer_name": "Rizky Pratama",
+      "total": 185000,
+      "discount": 10000,
+      "tax": 17500,
+      "grandTotal": 192500,
+      "paymentMethod": "Transfer Bank",
+      "paymentStatus": "Lunas",
+      "cashAmount": 192500,
+      "changeAmount": 0,
+      "items": [
+        {
+          "id": "sd8",
+          "sale_id": "sale_4",
+          "product_id": "p10",
+          "product_name": "Earphone Bluetooth Stereo Bass",
+          "quantity": 1,
+          "sellPrice": 110000
+        },
+        {
+          "id": "sd9",
+          "sale_id": "sale_4",
+          "product_id": "p8",
+          "product_name": "Fast Charger USB Type-C 20W",
+          "quantity": 1,
+          "sellPrice": 75000
+        }
+      ]
+    }
+  ],
+  "stock_movements": [
+    {
+      "id": "mv1",
+      "date": "2026-05-15T09:30:00Z",
+      "product_id": "p1",
+      "product_name": "Kopi Susu Aren Gula Semut",
+      "type": "in",
+      "quantity": 50,
+      "notes": "Pembelian dari supplier Toko Kopi Rempah Nusantara"
+    },
+    {
+      "id": "mv2",
+      "date": "2026-05-20T14:15:00Z",
+      "product_id": "p6",
+      "product_name": "Kaos Polos Premium Combed 30s",
+      "type": "in",
+      "quantity": 20,
+      "notes": "Pembelian dari supplier CV Busana Hijrah Abadi"
+    },
+    {
+      "id": "mv3",
+      "date": "2026-05-20T14:15:00Z",
+      "product_id": "p7",
+      "product_name": "Hijab Pashmina Voal Premium",
+      "type": "in",
+      "quantity": 15,
+      "notes": "Pembelian dari supplier CV Busana Hijrah Abadi"
+    },
+    {
+      "id": "mv4",
+      "date": "2026-05-28T11:20:00Z",
+      "product_id": "p1",
+      "product_name": "Kopi Susu Aren Gula Semut",
+      "type": "out",
+      "quantity": 2,
+      "notes": "Penjualan KSR-10041 (sale_1)"
+    },
+    {
+      "id": "mv5",
+      "date": "2026-05-28T11:20:00Z",
+      "product_id": "p2",
+      "product_name": "Bakso Sapi Kuah Sempurna",
+      "type": "out",
+      "quantity": 2,
+      "notes": "Penjualan KSR-10041 (sale_1)"
+    },
+    {
+      "id": "mv6",
+      "date": "2026-05-28T11:20:00Z",
+      "product_id": "p4",
+      "product_name": "Keripik Singkong Renyah Pedas",
+      "type": "out",
+      "quantity": 1,
+      "notes": "Penjualan KSR-10041 (sale_1)"
+    },
+    {
+      "id": "mv7",
+      "date": "2026-05-30T15:40:00Z",
+      "product_id": "p6",
+      "product_name": "Kaos Polos Premium Combed 30s",
+      "type": "out",
+      "quantity": 1,
+      "notes": "Penjualan KSR-10042 (sale_2)"
+    },
+    {
+      "id": "mv8",
+      "date": "2026-05-30T15:40:00Z",
+      "product_id": "p7",
+      "product_name": "Hijab Pashmina Voal Premium",
+      "type": "out",
+      "quantity": 2,
+      "notes": "Penjualan KSR-10042 (sale_2)"
+    },
+    {
+      "id": "mv9",
+      "date": "2026-05-30T15:40:00Z",
+      "product_id": "p1",
+      "product_name": "Kopi Susu Aren Gula Semut",
+      "type": "out",
+      "quantity": 1,
+      "notes": "Penjualan KSR-10042 (sale_2)"
+    },
+    {
+      "id": "mv10",
+      "date": "2026-06-01T08:10:00Z",
+      "product_id": "p1",
+      "product_name": "Kopi Susu Aren Gula Semut",
+      "type": "out",
+      "quantity": 2,
+      "notes": "Penjualan KSR-10043 (sale_3)"
+    },
+    {
+      "id": "mv11",
+      "date": "2026-06-01T10:30:00Z",
+      "product_id": "p10",
+      "product_name": "Earphone Bluetooth Stereo Bass",
+      "type": "out",
+      "quantity": 1,
+      "notes": "Penjualan KSR-10044 (sale_4)"
+    },
+    {
+      "id": "mv12",
+      "date": "2026-06-01T10:30:00Z",
+      "product_id": "p8",
+      "product_name": "Fast Charger USB Type-C 20W",
+      "type": "out",
+      "quantity": 1,
+      "notes": "Penjualan KSR-10044 (sale_4)"
+    }
+  ],
+  "settings": {
+    "logoUrl": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=200",
+    "storeName": "UMKM Smart",
+    "address": "Kawasan Ruko Tembalang Emas No. 12A, Kota Semarang, Jawa Tengah",
+    "phone": "0812-3456-7890",
+    "email": "teguh.aprianto@umkmsmart.com",
+    "npwp": "31.425.617.9-503.000",
+    "bankName": "Bank Central Asia (BCA)",
+    "bankAccount": "Teguh Aprianto",
+    "bankNumber": "7830491032"
+  }
+}

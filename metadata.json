@@ -1,0 +1,8 @@
+{
+  "name": "UMKM Smart",
+  "description": "Aplikasi manajemen UMKM modern dan responsif yang siap digunakan untuk retail, kuliner, fashion, jasa, dan UMKM rumahan, dengan POS, laporan, dan asisten pintar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
